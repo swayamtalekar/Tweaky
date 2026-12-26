@@ -1,25 +1,50 @@
 {
   "expo": {
-    "name": "TickApp",
-    "slug": "TickApp",
+    "name": "Tweaky",
+    "slug": "tick",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.swayam.tick",
+      "versionCode": 1,
+      "allowBackup": false,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#111827",
+        "foregroundImage": "./assets/icon.png"
       },
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4d8dfd1c-2406-4486-b97f-4c2c4bd935eb"
+      }
+    },
+    "owner": "swayamtalekar",
+    "plugins": [
+      "expo-audio",
+      "expo-asset",
+      "expo-video",
+      [
+        "expo-notifications",
+        {
+          "color": "#111827",
+          "defaultChannel": "tick_intervals_v2",
+          "sounds": [
+            "./assets/sounds/bell.wav",
+            "./assets/sounds/chime.wav",
+            "./assets/sounds/gentle.wav"
+          ],
+          "enableRemoteNotifications": false
+        }
+      ]
+    ]
   }
 }
