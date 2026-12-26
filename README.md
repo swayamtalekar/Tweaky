@@ -6,8 +6,23 @@ There is **no backend, no account, no cloud sync, no telemetry, and no external 
 
 ---
 
+## Download for Android (v1.0.0)
+
+- **[Download Tweaky v1.0.0 APK (~68 MB)](https://github.com/swayamtalekar/Tweaky/releases/download/v1.0.0/Tweaky-v1.0.0.apk)**
+- Or browse all versions on the **[Releases page](https://github.com/swayamtalekar/Tweaky/releases)**.
+
+### How to install on your phone
+1. Download `Tweaky-v1.0.0.apk` on your Android phone.
+2. Open the downloaded file from your notification shade or **Files / Downloads** app.
+3. If Android asks, allow **Install unknown apps** for your browser or file manager.
+4. Tap **Install**, then open **Tweaky** (no Expo Go or developer server required).
+5. After opening, allow **Notifications** (and **Alarms & reminders** on Android 12+) so alarms and interval reminders pop up reliably.
+
+---
+
 ## Table of Contents
 
+- [Download for Android (v1.0.0)](#download-for-android-v100)
 - [Features](#features)
 - [How to Use Tweaky](#how-to-use-tweaky)
 - [Architecture & Storage Design](#architecture--storage-design)
