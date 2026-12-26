@@ -12,7 +12,7 @@ There is **no backend, no account, no cloud sync, no telemetry, and no external 
 
 ## Download for Android (v1.0.0)
 
-- **[Download Tweaky v1.0.0 APK (~68 MB)](https://github.com/swayamtalekar/Tweaky/releases/download/v1.0.0/Tweaky-v1.0.0.apk)**
+- **[Download Tweaky v1.0.0 APK (~70 MB)](https://github.com/swayamtalekar/Tweaky/releases/download/v1.0.0/Tweaky-v1.0.0.apk)**
 - Or browse all versions on the **[Releases page](https://github.com/swayamtalekar/Tweaky/releases)**.
 
 ### How to install on your phone
