@@ -5,6 +5,7 @@ import {
   AppState,
   Easing,
   FlatList,
+  Image,
   LayoutAnimation,
   Linking,
   Modal,
@@ -51,6 +52,7 @@ import {
 } from '../utils/reminders';
 
 const APP_VERSION = '1.0.0';
+const APP_LOGO = require('../../assets/icon.png');
 
 function blendHex(baseHex: string, tintHex: string, ratio: number): string {
   const b = baseHex.replace('#', '');
@@ -1509,11 +1511,14 @@ export function MoreScreen() {
           ]}
         >
           <View style={styles.aboutTopRow}>
-            <View>
-              <Text style={[styles.aboutTitle, { color: colors.text }]}>Tweaky</Text>
-              <Text style={[styles.cardSub, { color: colors.textSecondary }]}>
-                100% offline · Unlimited local file storage
-              </Text>
+            <View style={styles.aboutBrandRow}>
+              <Image source={APP_LOGO} style={styles.aboutLogo} />
+              <View>
+                <Text style={[styles.aboutTitle, { color: colors.text }]}>Tweaky</Text>
+                <Text style={[styles.cardSub, { color: colors.textSecondary }]}>
+                  100% offline · Unlimited local file storage
+                </Text>
+              </View>
             </View>
             <View
               style={[
@@ -2291,6 +2296,17 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
+  },
+  aboutBrandRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    flex: 1,
+  },
+  aboutLogo: {
+    width: 38,
+    height: 38,
+    borderRadius: 10,
   },
   aboutTitle: {
     fontSize: 20,

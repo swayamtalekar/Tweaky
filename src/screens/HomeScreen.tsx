@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import {
+  Image,
   Modal,
   Pressable,
   ScrollView,
@@ -7,6 +8,8 @@ import {
   Text,
   View,
 } from 'react-native';
+
+const APP_LOGO = require('../../assets/icon.png');
 import { TaskDetailModal } from '../components/TaskDetailModal';
 import { TaskRow } from '../components/TaskRow';
 import { useApp } from '../context/AppContext';
@@ -105,11 +108,14 @@ export function HomeScreen() {
       showsVerticalScrollIndicator={false}
     >
       <View style={styles.headerRow}>
-        <View>
-          <Text style={[styles.title, { color: colors.text }]}>Tweaky</Text>
-          <Text style={[styles.subtitle, { color: colors.textSecondary }]}>
-            {todayTasks.length} due today · {activeTasks.length} active
-          </Text>
+        <View style={styles.brandRow}>
+          <Image source={APP_LOGO} style={styles.brandLogo} />
+          <View>
+            <Text style={[styles.title, { color: colors.text }]}>Tweaky</Text>
+            <Text style={[styles.subtitle, { color: colors.textSecondary }]}>
+              {todayTasks.length} due today · {activeTasks.length} active
+            </Text>
+          </View>
         </View>
       </View>
 
@@ -360,6 +366,16 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'center',
     marginBottom: 16,
+  },
+  brandRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+  },
+  brandLogo: {
+    width: 42,
+    height: 42,
+    borderRadius: 11,
   },
   title: { fontSize: 28, fontWeight: '700' },
   subtitle: { fontSize: 13, marginTop: 2 },

@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/icon.png" alt="Tweaky logo" width="76" />
+</p>
+
 # Tweaky
 
 **Tweaky** is a fast, lightweight, **100% offline** personal productivity app for Android built with **Expo (SDK 58)**, **React Native (0.88)**, **React 19**, and **TypeScript (strict mode)**.
